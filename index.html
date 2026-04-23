@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DRAPE — Fashion Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">DRAPE</div>
+  <ul class="nav-links">
+    <li><a href="#" class="active">Shop</a></li>
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="cart-btn" id="cartToggle">
+      🛍 Cart
+      <span class="cart-count" id="cartCount" style="display:none">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-tag">New Collection — 2025</p>
+  <h1>Dress with<br/><em>Intention.</em></h1>
+  <p class="hero-sub">Curated essentials for the modern wardrobe — from relaxed trousers to modest activewear.</p>
+  <div class="hero-cta">
+    <button class="btn-primary" onclick="document.querySelector('.shop-section').scrollIntoView({behavior:'smooth'})">
+      Shop Now
+    </button>
+    <button class="btn-ghost">Lookbook</button>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- SHOP SECTION -->
+<section class="shop-section">
+  <div class="section-header">
+    <h2>Our Collection</h2>
+    <p id="resultCount">12 pieces</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="trouser">Trousers</button>
+    <button class="filter-btn" data-filter="tshirt">T-Shirts</button>
+    <button class="filter-btn" data-filter="shirt">Shirts</button>
+    <button class="filter-btn" data-filter="hijab">Sports Hijab</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo-sm">DRAPE</div>
+  <p>© 2025 Drape Fashion. All rights reserved.</p>
+  <p>Free shipping on orders over $60</p>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h3>Your Cart</h3>
+    <button class="close-btn" id="closeCart">✕</button>
+  </div>
+  <div class="drawer-items" id="cartItems"></div>
+  <div class="drawer-footer" id="drawerFooter" style="display:none">
+    <div class="total-row">
+      <span>Total</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <button class="checkout-btn">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Added to cart ✓</div>
+
+<script src="script.js"></script>
+</body>
+</html>
